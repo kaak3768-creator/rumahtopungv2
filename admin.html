@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex"><meta name="theme-color" content="#0f3b31"><title>Panel Admin - Rumah Topung</title>
+<link rel="icon" type="image/png" sizes="48x48" href="assets/logo-48.png"><link rel="shortcut icon" href="favicon.ico"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/admin.css"></head>
+<body class="ad">
+<section id="login" class="lg" hidden><div class="lgc"><img class="lgb" src="assets/logo-96.png" width="54" height="54" alt="Logo Rumah Topung"><h1>Rumah Topung</h1><p>Masuk ke panel admin</p>
+<form id="lf" novalidate><div><label for="lu">Email admin</label><input id="lu" autocomplete="username"></div><div><label for="lp">Kata sandi</label><input id="lp" type="password" autocomplete="current-password"></div><p class="err" id="le"></p><div><button class="b1" type="submit" style="width:100%">Masuk</button></div></form>
+<a href="index.html">&larr; Kembali ke website</a></div></section>
+<div id="app" class="shell" hidden>
+<aside class="asd"><div class="sb"><img class="sbl" src="assets/logo-96.png" width="38" height="38" alt=""><div><b>Rumah Topung</b><small>Panel Admin</small></div></div><nav id="tabs" aria-label="Menu admin"></nav>
+<div class="sf"><a href="index.html">Lihat website</a><button id="out" type="button" hidden>Keluar</button></div></aside>
+<main class="mn"><div class="mtop"><b>Rumah Topung</b><div><a href="index.html">Website</a><button id="out2" type="button">Keluar</button></div></div><div id="main"></div></main>
+</div>
+<dialog id="dlg"><button class="x" id="dx" type="button" aria-label="Tutup">×</button><h2 id="dt"></h2><form id="df" novalidate></form></dialog>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4"></script>
+<script src="assets/supabase-config.js"></script>
+<script src="assets/supabase-bridge.js"></script>
+<script src="assets/db.js"></script>
+<script src="assets/wilayah.js"></script>
+<script src="assets/cloud.js"></script>
+<script>TP_READY.then(function(){var s=document.createElement("script");s.src="assets/admin.js";document.body.appendChild(s)})</script>
+</body></html>
